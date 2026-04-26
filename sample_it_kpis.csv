@@ -1,0 +1,4 @@
+month,incidents,avg_resolution_hours,change_success_rate,system_uptime,budget_variance_percent
+2026-01,120,8.5,94,99.8,2.1
+2026-02,105,7.2,95,99.9,1.4
+2026-03,98,6.8,96,99.9,-0.5
